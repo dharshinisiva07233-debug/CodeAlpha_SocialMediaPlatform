@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mingle</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="auth" hidden>
+    <div class="pitch">
+      <h1>mingle</h1>
+      <p>Say something. Find your people.</p>
+    </div>
+    <form id="authForm">
+      <h2>Welcome</h2>
+      <input name="username" placeholder="Username" autocomplete="username" required>
+      <input name="password" type="password" placeholder="Password (6+ characters)" autocomplete="current-password" required>
+      <button value="login">Log in</button>
+      <button value="register" class="ghost">Create account</button>
+    </form>
+  </section>
+
+  <div id="app" hidden>
+    <header>
+      <a class="logo" href="#home">mingle</a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#following">Following</a>
+        <a href="#people">People</a>
+        <a href="#me">Profile</a>
+        <button id="logout" class="ghost">Log out</button>
+      </nav>
+    </header>
+    <main id="view"></main>
+  </div>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
