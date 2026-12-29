@@ -68,6 +68,3 @@ All routes except register and login need an `Authorization: Bearer <token>` hea
 | POST | `/api/posts/:id/like` | Like or unlike |
 | POST | `/api/posts/:id/comments` | Add a comment |
 
-## Limitations
-
-This is a learning project. It has no login rate limiting or session expiry, so add both before using it publicly.
